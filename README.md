@@ -3,8 +3,6 @@
 > [!NOTE]  
 > **Showcase Repository:** This project was developed as an end-to-end A-Level coursework assignment and relies on specific local folder structures (e.g., `/music/Artist/Album/Song.mp3`) and a pre-configured Firebase database. While the code is provided here to showcase the architecture, algorithms, and implementation, fully running it locally requires recreating these exact data dependencies.
 
-![Streem Demo](https://via.placeholder.com/800x400?text=Streem+Audio+Streaming+Service)
-
 Streem is an end-to-end, web-based audio streaming platform with integrated song recommendation features and automated lyric generation. Designed originally for A-Level coursework, this project showcases a full-stack architecture combining a React frontend, Node.js backend, and Python-based Machine Learning pipelines for audio analysis.
 
 ## 🚀 Key Features
