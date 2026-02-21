@@ -1,0 +1,8 @@
+.input{
+    border-width: 1px;
+    border-color: transparent;
+}
+.input:hover, .input:focus, .input:focus-visible {
+    border-color: #646cff;
+    outline: none;
+}

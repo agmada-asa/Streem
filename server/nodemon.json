@@ -1,0 +1,8 @@
+{
+  "ignore": [
+    "spotify-token.config.json",
+    "trackDetails.json",
+    "tracks.json",
+    "audioAnalysis.ts"
+  ]
+}

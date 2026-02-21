@@ -1,0 +1,54 @@
+.input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  height: 0.25rem;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  position: absolute;  
+}
+
+.input-bg{
+    height: 0.25rem;
+    background-color: rgb(30 41 59);
+    border-radius: 100px;
+}
+
+.input-passed{
+    height: 0.25rem;
+    border-bottom-left-radius: 100px;
+    border-top-left-radius: 100px;
+    top: 0;
+  left: 0;
+  z-index: 1;
+  position: absolute;  
+}
+
+.input-container{
+    position: relative;
+    display: inline-block;
+}
+
+/***** Thumb Styles *****/
+/***** Chrome, Safari, Opera, and Edge Chromium *****/
+.input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; /* Override default look */
+  appearance: none;
+  background-color: white;
+  /* margin-top: -0rem; */
+  height: 0.75rem;
+  width: 0.75rem;    
+  border-radius: 100px;
+}
+
+/***** Thumb Styles *****/
+/***** Firefox *****/
+.input[type="range"]::-moz-range-thumb {
+  border: none; /*Removes extra border that FF applies*/
+  border-radius: 100px; /*Removes default border-radius that FF applies*/
+  background-color: white;
+  height: 0.75rem;
+  width: 0.75rem;
+}

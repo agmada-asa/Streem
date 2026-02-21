@@ -1,0 +1,5 @@
+/node_modules
+.env
+spotify-token.config.json
+/src/assets/music
+src/utilities/firebase/firebase.ts

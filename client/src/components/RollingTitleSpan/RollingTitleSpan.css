@@ -1,0 +1,26 @@
+.title-wrapper{
+    width: 12rem;
+    height: 1.5rem;
+    overflow: hidden;
+}
+
+
+.title-text-wrapper {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+
+@keyframes title-wrapper-animated {
+    0% {
+        transform: translateX(0);
+    }
+
+    10% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
